@@ -1,0 +1,134 @@
+{
+  "resourceKits": [
+    {
+      "id": "resource1",
+      "title": "RTO Compliance Guide",
+      "description": "Complete guide to RTO compliance requirements and standards",
+      "price": 199.99,
+      "image": "images/resources1.jpg",
+      "contents": [
+        "Compliance checklist",
+        "Audit preparation guide",
+        "Documentation templates",
+        "Risk management framework"
+      ]
+    },
+    {
+      "id": "resource2",
+      "title": "Training Assessment Tools",
+      "description": "Comprehensive assessment tools and templates for RTOs",
+      "price": 149.99,
+      "image": "images/resources2.jpg",
+      "contents": [
+        "Assessment templates",
+        "Validation tools",
+        "Moderation guides",
+        "Quality assurance checklists"
+      ]
+    },
+    {
+      "id": "resource3",
+      "title": "Student Management System",
+      "description": "Digital tools for managing student records and progress",
+      "price": 299.99,
+      "image": "images/resources3.jpg",
+      "contents": [
+        "Student database templates",
+        "Progress tracking tools",
+        "Reporting frameworks",
+        "Enrollment management system"
+      ]
+    },
+    {
+      "id": "resource4",
+      "title": "Quality Training Materials",
+      "description": "High-quality training resources for various courses",
+      "price": 249.99,
+      "image": "images/resources4.jpg",
+      "contents": [
+        "Course materials",
+        "Presentation templates",
+        "Learning activities",
+        "Assessment resources"
+      ]
+    },
+    {
+      "id": "resource5",
+      "title": "RTO Marketing Toolkit",
+      "description": "Marketing resources to promote your RTO services",
+      "price": 179.99,
+      "image": "images/resources5.jpg",
+      "contents": [
+        "Marketing templates",
+        "Social media guides",
+        "Brochure designs",
+        "Website content"
+      ]
+    },
+    {
+      "id": "resource6",
+      "title": "Staff Training Resources",
+      "description": "Resources for training RTO staff and trainers",
+      "price": 199.99,
+      "image": "images/resources6.jpg",
+      "contents": [
+        "Staff training manuals",
+        "Professional development guides",
+        "Performance assessment tools",
+        "Team building resources"
+      ]
+    },
+    {
+      "id": "resource7",
+      "title": "Financial Management Tools",
+      "description": "Tools for managing RTO finances and budgets",
+      "price": 229.99,
+      "image": "images/resources7.jpg",
+      "contents": [
+        "Budget templates",
+        "Financial reporting tools",
+        "Fee management system",
+        "Cost analysis frameworks"
+      ]
+    },
+    {
+      "id": "resource8",
+      "title": "Quality Assurance Framework",
+      "description": "Comprehensive quality assurance system for RTOs",
+      "price": 279.99,
+      "image": "images/resources8.jpg",
+      "contents": [
+        "Quality assurance procedures",
+        "Audit frameworks",
+        "Continuous improvement tools",
+        "Performance indicators"
+      ]
+    },
+    {
+      "id": "resource9",
+      "title": "Student Support Resources",
+      "description": "Resources for supporting student success",
+      "price": 159.99,
+      "image": "images/resources9.jpg",
+      "contents": [
+        "Student support guides",
+        "Counseling resources",
+        "Study skills materials",
+        "Career development tools"
+      ]
+    },
+    {
+      "id": "resource10",
+      "title": "Technology Integration Guide",
+      "description": "Guide for integrating technology in RTO operations",
+      "price": 199.99,
+      "image": "images/resources10.jpg",
+      "contents": [
+        "Technology implementation guides",
+        "Digital learning resources",
+        "Online assessment tools",
+        "System integration frameworks"
+      ]
+    }
+  ]
+} 

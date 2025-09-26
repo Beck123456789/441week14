@@ -1,0 +1,40 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Certificate III in Business Administration",
+            "description": "This qualification reflects the role of individuals who apply a broad range of administrative competencies in varied work contexts, using some discretion and judgement.",
+            "price": 2999.00,
+            "image": "images/course1.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Certificate IV in Leadership and Management",
+            "description": "This qualification reflects the role of individuals working as developing and emerging leaders and managers in a range of enterprise and industry contexts.",
+            "price": 3999.00,
+            "image": "images/course2.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Diploma of Project Management",
+            "description": "This qualification reflects the role of individuals who apply project management skills and knowledge in a variety of contexts, across a number of industry sectors.",
+            "price": 4999.00,
+            "image": "images/course3.jpg"
+        },
+        {
+            "id": 4,
+            "name": "Certificate III in Individual Support",
+            "description": "This qualification reflects the role of workers in the community and/or residential setting who follow an individualised plan to provide person-centred support.",
+            "price": 3499.00,
+            "image": "images/course4.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Certificate IV in Training and Assessment",
+            "description": "This qualification reflects the roles of individuals delivering training and assessment services in the vocational education and training (VET) sector.",
+            "price": 4499.00,
+            "image": "images/course5.jpg"
+        }
+       
+    ]
+} 

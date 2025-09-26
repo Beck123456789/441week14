@@ -1,0 +1,101 @@
+<!-- week10/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech Shop - Beck's One-Stop Shop for Everything Tech</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i> Training Portal
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="products.html"><i class="fas fa-box"></i> Courses</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Enrollments</a>
+            <a href="checkout.html"><i class="fas fa-credit-card"></i> Checkout</a>
+        </div>
+        <div class="user-info" id="userInfo">
+            <i class="fas fa-user"></i> Welcome, Guest
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="banner">
+            <div class="banner-content">
+                <h1>Champion<br>RTO</h1>
+                <p class="banner-subtitle">Committed to providing the highest quality RTO</p>
+                <div class="contact-info">
+                    <div><i class="fas fa-phone"></i> +86 158 2428 5010</div>
+                    <div><i class="fas fa-envelope"></i> 3108941969@qq.com</div>
+                    <div><i class="fas fa-map-marker-alt"></i> 73 Sarton Rd, CLAYTON, VIC 3168</div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="auth-container">
+        <div class="auth-forms">
+            <div class="register-form">
+                <h2><i class="fas fa-user-plus"></i> Register New User</h2>
+                <form id="registerForm">
+                    <div class="form-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Username" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-envelope"></i>
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-phone"></i>
+                        <input type="tel" placeholder="Phone Number" pattern="[0-9]{10,11}" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-primary">
+                        <i class="fas fa-user-plus"></i> Register
+                    </button>
+                </form>
+            </div>
+
+            <div class="login-form">
+                <h2><i class="fas fa-sign-in-alt"></i> Login</h2>
+                <form id="loginForm">
+                    <div class="form-group">
+                        <i class="fas fa-user"></i>
+                        <input type="text" placeholder="Username" required>
+                    </div>
+                    <div class="form-group">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" placeholder="Password" required>
+                    </div>
+                    <button type="submit" class="btn-success">
+                        <i class="fas fa-sign-in-alt"></i> Login
+                    </button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Tech Shop. All rights reserved.</p>
+            <p>RTO Number: 134679</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-qq"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

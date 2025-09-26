@@ -1,0 +1,62 @@
+<!-- week10/cart.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses & Resources - Training Portal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body onload="protectRoute()">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i> Training Portal
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="products.html"><i class="fas fa-book"></i> Courses</a>
+            <a href="cart.html" class="active"><i class="fas fa-shopping-cart"></i> Enrollments</a>
+            <a href="checkout.html"><i class="fas fa-credit-card"></i> Checkout</a>
+        </div>
+        <div class="user-info" id="userInfo"></div>
+    </nav>
+
+    <main class="cart-container">
+        <div class="tabs">
+            <button class="tab-btn active" onclick="switchTab('courses')">Courses</button>
+            <button class="tab-btn" onclick="switchTab('resources')">Resources</button>
+        </div>
+
+        <div id="coursesTab" class="tab-content active">
+            <h1>Enrolled Courses</h1>
+            <div class="courses-grid" id="coursesGrid"></div>
+        </div>
+
+        <div id="resourcesTab" class="tab-content">
+            <h1>Course Resources</h1>
+            <div class="resources-grid" id="resourcesGrid"></div>
+        </div>
+
+        <div class="cart-total">
+            <h3>Total: $<span id="cartTotal">0.00</span></h3>
+            <button class="btn-primary" onclick="proceedToConfirmation()">
+                <i class="fas fa-shopping-cart"></i> Proceed to Checkout
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Training Portal. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-qq"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/cart.js"></script>
+</body>
+</html>

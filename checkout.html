@@ -1,0 +1,54 @@
+<!-- week10/checkout.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Payment - Training Portal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body onload="protectRoute()">
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-graduation-cap"></i> Training Portal
+        </div>
+        <div class="nav-links">
+            <a href="index.html"><i class="fas fa-home"></i> Home</a>
+            <a href="products.html"><i class="fas fa-book"></i> Courses</a>
+            <a href="cart.html"><i class="fas fa-shopping-cart"></i> Enrollments</a>
+            <a href="checkout.html" class="active"><i class="fas fa-credit-card"></i> Checkout</a>
+        </div>
+        <div class="user-info" id="userInfo"></div>
+    </nav>
+
+    <main class="checkout-container">
+        <h1>Course Enrollment Summary</h1>
+        <div class="order-confirmation" id="orderConfirmation"></div>
+        <div class="checkout-buttons">
+            <button class="btn-success" onclick="downloadOrders()">
+                <i class="fas fa-download"></i> Download Enrollment Details
+            </button>
+            <button class="btn-warning" onclick="clearStorage()">
+                <i class="fas fa-trash"></i> Clear Enrollments
+            </button>
+            <button class="btn-danger" onclick="logout()">
+                <i class="fas fa-sign-out-alt"></i> Logout
+            </button>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Training Portal. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-weixin"></i></a>
+                <a href="#"><i class="fab fa-weibo"></i></a>
+                <a href="#"><i class="fab fa-qq"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/checkout.js"></script>
+</body>
+</html>
